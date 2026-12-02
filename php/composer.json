@@ -1,0 +1,8 @@
+{
+  "name": "neylis/search-ean",
+  "description": "Client for the Search-EAN API: products by barcode (EAN, UPC, ISBN, GTIN), search, batches.",
+  "type": "library",
+  "require": { "php": ">=8.1" },
+  "autoload": { "files": ["src/SearchEan.php"] },
+  "homepage": "https://search-ean.com/en/api"
+}
