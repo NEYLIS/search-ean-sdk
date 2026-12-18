@@ -1,7 +1,7 @@
 # search-ean (JavaScript / TypeScript)
 
 ```bash
-git clone https://github.com/NEYLIS/search-ean-sdk && npm install ./search-ean-sdk/js   # not on npm yet
+npm install search-ean
 ```
 
 ```ts

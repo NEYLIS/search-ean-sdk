@@ -1,7 +1,7 @@
 # searchean (Python)
 
 ```bash
-pip install git+https://github.com/NEYLIS/search-ean-sdk#subdirectory=python   # not on PyPI yet
+pip install search-ean   # import searchean
 ```
 
 ```python

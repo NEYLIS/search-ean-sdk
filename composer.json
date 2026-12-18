@@ -1,0 +1,12 @@
+{
+  "name": "neylis/search-ean",
+  "description": "Client for the Search-EAN API: products by barcode (EAN, UPC, ISBN, GTIN), search, batches.",
+  "type": "library",
+  "license": "MIT",
+  "authors": [{ "name": "Neylis SAS" }],
+  "keywords": ["ean", "gtin", "upc", "isbn", "barcode", "product", "api"],
+  "homepage": "https://search-ean.com/en/api",
+  "support": { "issues": "https://github.com/NEYLIS/search-ean-sdk/issues" },
+  "require": { "php": ">=8.1" },
+  "autoload": { "files": ["php/src/SearchEan.php"] }
+}

@@ -1,7 +1,7 @@
 # neylis/search-ean (PHP)
 
-PHP 8.1+, no dependencies (PHP streams; HTTPS needs the `openssl` extension). Not on Packagist yet: copy
-`src/SearchEan.php` or add this repository as a Composer `vcs` repository.
+PHP 8.1+, no dependencies (PHP streams; HTTPS needs the `openssl` extension). Install with
+`composer require neylis/search-ean` (autoloaded), or copy `src/SearchEan.php`.
 
 ```php
 require 'src/SearchEan.php';

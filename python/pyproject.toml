@@ -3,12 +3,26 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "searchean"
+name = "search-ean"
 version = "0.1.0"
 description = "Client for the Search-EAN API: products by barcode (EAN, UPC, ISBN, GTIN), search, batches."
 readme = "README.md"
 requires-python = ">=3.9"
 dependencies = []
+license = { text = "MIT" }
+authors = [{ name = "Neylis SAS" }]
+keywords = ["ean", "gtin", "upc", "isbn", "barcode", "product", "api"]
+classifiers = [
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Operating System :: OS Independent",
+  "Topic :: Software Development :: Libraries",
+]
 
 [project.urls]
 Homepage = "https://search-ean.com/en/api"
+Repository = "https://github.com/NEYLIS/search-ean-sdk"
+Issues = "https://github.com/NEYLIS/search-ean-sdk/issues"
+
+[tool.setuptools]
+packages = ["searchean"]
