@@ -17,6 +17,10 @@ All clients share the same shape: `product(code)` (null/None if unknown), `searc
 and an error type with the HTTP `status`, a stable `code` (`quota_exceeded`, `rate_limited`, `invalid_code`…) and the
 `Retry-After` value. Keep your key on the server side.
 
+## License
+
+MIT, © 2026 Neylis SAS. See [LICENSE](LICENSE).
+
 ## Tests
 
 ```bash
